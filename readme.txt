@@ -4,7 +4,7 @@ Tags: bibliography, references, citation, hanging indent, footnotes
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,7 +27,7 @@ There is no build step and no external dependencies.
 
 == Installation ==
 
-1. Upload the `hanging-indent` folder to `/wp-content/plugins/`, or install the plugin through the Plugins screen in WordPress.
+1. Upload the `fernwell-bibliography` folder to `/wp-content/plugins/`, or install the plugin through the Plugins screen in WordPress.
 2. Activate the plugin through the **Plugins** screen.
 3. In the post editor, add the **Fernwell Bibliography** block and type or paste your references, one per line. Adjust the list style, indent, and spacing in the block's **Bibliography** panel.
 
@@ -65,6 +65,9 @@ The bibliography still renders as an ordinary numbered or bulleted list, because
 
 == Changelog ==
 
+= 1.0.1 =
+* Refined the plugin description.
+
 = 1.0.0 =
 * Initial release.
 * Numbered and unnumbered hanging-indent bibliographies in a single flowing block.
@@ -76,6 +79,9 @@ The bibliography still renders as an ordinary numbered or bulleted list, because
 * Static save with a render-time anchor pass, so content survives deactivation.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Documentation only; no functional changes.
 
 = 1.0.0 =
 Initial release.
